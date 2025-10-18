@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ramda.js</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f7f7f7;
+    }
+
+    .container {
+      width: 1280px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 20px;
+    }
+  
+    .logo a {
+      text-decoration: none;
+      font-size: 36px;
+      color: black;
+    }
+    .logo span {
+      color: #00a2e8;
+    }
+
+    .top-menu {
+      text-align: center;
+      background-color: #2d3e50;
+      padding: 10px 0;
+    }
+    .top-menu a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+    }
+    .top-menu a:hover {
+      background-color: #00a2e8;
+    }
+
+    .main {
+      display: inline-block;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .sidebar {
+      display: inline-block;
+      width: 20%;
+      vertical-align: top;
+      border: 1px solid #ccc;
+    }
+    .sidebar ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+    .sidebar li {
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+    }
+    .sidebar li.active {
+      background-color: #eaeaea;
+    }
+
+    .content {
+      display: inline-block;
+      width: 75%;
+      vertical-align: top;
+      margin-left: 20px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    .content img {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .text {
+      text-align: justify;
+      margin-top: 20px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      border-top: 1px solid #ccc;
+      padding: 10px;
+      background-color: #f0f0f0;
+    }
+    .footer a {
+      display: inline-block;
+      margin: 0 10px;
+      text-decoration: none;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+ 
+    <div class="logo">
+      <a href="#"><b>Ram</b><span>da.js</span></a>
+    </div>
+
+    <div class="top-menu">
+      <a href="#">Functional Programming</a>
+      <a href="#">Ramda</a>
+      <a href="#">Fantasy Land Spec</a>
+      <a href="#">Node.js for all</a>
+    </div>
+
+    <div class="main">
+
+      <div class="sidebar">
+        <ul>
+          <li>Ramda</li>
+          <li class="active">Why Ramda?</li>
+          <li>What's Different?</li>
+          <li>Introductions</li>
+          <li>Philosophy</li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <img src="ramda-logo.png" alt="Ramda Logo">
+        <div class="text">
+          <p>Lorem ipsum — класическая панаграмма, условный текст-заполнитель, вставляемый в макет страницы...</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit...</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <a href="#">Ramda</a>
+      <a href="#">Why Ramda?</a>
+      <a href="#">What's Different?</a>
+      <a href="#">Introductions</a>
+      <a href="#">Philosophy</a>
+      <span>Copyright &copy; 2018</span>
+    </div>
+  </div>
+</body>
+</html>
